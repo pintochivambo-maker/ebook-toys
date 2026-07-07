@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brinquedos de Cartão com Estrutura - Livro Digital</title>
+    <!-- Tailwind CSS para um design moderno e carregamento ultra-rápido -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        .bg-wood { background-color: #e28743; }
+        .bg-cardboard { background-color: #f2ede4; }
+    </style>
+</head>
+<body class="bg-cardboard text-gray-800 font-sans antialiased">
+
+    <!-- HEADER / LOGO -->
+    <header class="bg-white shadow-sm py-4">
+        <div class="max-w-6xl mx-auto px-4 flex justify-between items-center">
+            <div class="flex items-center space-x-2">
+                <span class="text-2xl font-bold text-orange-600 tracking-wider">NETO'S BUY MORE</span>
+            </div>
+            <span class="text-sm font-semibold bg-orange-100 text-orange-800 px-3 py-1 rounded-full uppercase tracking-wider">E-book Oficial</span>
+        </div>
+    </header>
+
+    <!-- HERO SECTION (ZONA PRINCIPAL) -->
+    <section class="max-w-6xl mx-auto px-4 py-12 md:py-20 grid md:grid-cols-2 gap-12 items-center">
+        <div>
+            <h1 class="text-4xl md:text-5xl font-black text-gray-900 leading-tight mb-6">
+                Transforme simples caixas de cartão em <span class="text-orange-600">brinquedos incríveis e resistentes!</span>
+            </h1>
+            <p class="text-lg text-gray-600 mb-8 leading-relaxed">
+                Um guia prático para criar brinquedos caseiros realistas, estruturados e cheios de cor — usando apenas cartão, cola e imaginação. Ideal para pais, educadores e artesãos.
+            </p>
+            
+            <!-- CHAMADA PARA AÇÃO (BOTÃO DE COMPRA) -->
+            <div class="space-y-4">
+                <!-- COLOQUE O SEU LINK DE PAGAMENTO NO "href" ABAIXO -->
+                <a href="SEU_LINK_DE_PAGAMENTO_AQUI" class="block text-center bg-orange-600 hover:bg-orange-700 text-white font-bold text-xl py-4 px-8 rounded-xl shadow-lg transform hover:-translate-y-0.5 transition-all duration-150">
+                    QUERO O MEU E-BOOK AGORA
+                </a>
+                <div class="flex items-center justify-center space-x-4 text-sm text-gray-500">
+                    <span>⚡ Acesso Imediato</span>
+                    <span>•</span>
+                    <span>🔒 Pagamento Seguro</span>
+                    <span>•</span>
+                    <span>📱 Formato PDF</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- IMAGEM DO PRODUTO / MOCKUP -->
+        <div class="flex justify-center">
+            <div class="bg-white p-4 rounded-2xl shadow-xl max-w-sm border border-gray-100 transform rotate-1 hover:rotate-0 transition-transform duration-300">
+                <!-- Banner ou foto de capa do livro -->
+                <div class="bg-orange-500 h-96 rounded-xl flex flex-col justify-between p-6 text-white relative overflow-hidden">
+                    <div class="absolute -right-10 -top-10 w-40 h-40 bg-orange-400 rounded-full opacity-50"></div>
+                    <div>
+                        <p class="text-xs uppercase tracking-widest font-bold opacity-75">Guia Passo a Passo</p>
+                        <h2 class="text-3xl font-black mt-2 leading-tight">Brinquedos de Cartão com Estrutura</h2>
+                    </div>
+                    <div class="border-t border-orange-400 pt-4">
+                        <p class="text-sm font-bold tracking-widest uppercase">BUY MORE TOTO'S</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- O QUE VAI APRENDER -->
+    <section class="bg-white py-16 border-t border-b border-gray-100">
+        <div class="max-w-6xl mx-auto px-4">
+            <h2 class="text-3xl font-black text-center text-gray-900 mb-12">O que você vai encontrar no guia:</h2>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- PROJETO 1 -->
+                <div class="bg-cardboard p-6 rounded-xl border border-gray-200">
+                    <div class="text-3xl mb-4">🚗</div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-2">Projeto 1: Carrinho</h3>
+                    <p class="text-gray-600 text-sm">Aprenda a fazer a base estrutural em camadas (Chassis), montagem de eixos móveis e acabamento realista com jantes.</p>
+                </div>
+
+                <!-- PROJETO 2 -->
+                <div class="bg-cardboard p-6 rounded-xl border border-gray-200">
+                    <div class="text-3xl mb-4">🚀</div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-2">Projeto 2: Foguete</h3>
+                    <p class="text-gray-600 text-sm">Construção vertical estável com cone superior simétrico, aletas de estabilização e propulsores aerodinâmicos.</p>
+                </div>
+
+                <!-- PROJETO 3 -->
+                <div class="bg-cardboard p-6 rounded-xl border border-gray-200">
+                    <div class="text-3xl mb-4">🏠</div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-2">Projeto 3: Casa de Brincar</h3>
+                    <p class="text-gray-600 text-sm">O projeto mais completo! Paredes reforçadas em L, cortes limpos para portas/janelas e telhado removível.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- MATERIAIS SIMPLES -->
+    <section class="max-w-4xl mx-auto px-4 py-16 text-center">
+        <h2 class="text-3xl font-black text-gray-900 mb-4">Tudo com materiais que já tem em casa!</h2>
+        <p class="text-lg text-gray-600 mb-8">Não precisa gastar fortunas em ferramentas. Você só vai precisar de:</p>
+        <div class="flex flex-wrap justify-center gap-3 text-sm font-medium text-gray-700">
+            <span class="bg-white px-4 py-2 rounded-full shadow-sm border border-gray-200">📦 Caixas de Papelão</span>
+            <span class="bg-white px-4 py-2 rounded-full shadow-sm border border-gray-200">✂️ Tesoura / X-ato</span>
+            <span class="bg-white px-4 py-2 rounded-full shadow-sm border border-gray-200">🧴 Cola Branca / Quente</span>
+            <span class="bg-white px-4 py-2 rounded-full shadow-sm border border-gray-200">🪵 Palitos de Madeira</span>
+            <span class="bg-white px-4 py-2 rounded-full shadow-sm border border-gray-200">🎨 Tintas Acrílicas</span>
+        </div>
+    </section>
+
+    <!-- SEÇÃO DE PREÇO E FECHAMENTO -->
+    <section class="bg-gray-900 text-white py-16 text-center">
+        <div class="max-w-3xl mx-auto px-4">
+            <p class="text-orange-400 font-bold uppercase tracking-widest mb-2">Oferta Especial de Lançamento</p>
+            <h2 class="text-4xl font-black mb-6">Comece a construir memórias hoje mesmo</h2>
+            <p class="text-gray-400 mb-8 max-w-lg mx-auto">
+                "O melhor brinquedo não é o mais caro, é aquele que foi feito com amor, criatividade e as próprias mãos."
+            </p>
+            
+            <!-- COLOQUE O SEU LINK DE PAGAMENTO NO "href" ABAIXO -->
+            <div class="inline-block bg-orange-600 hover:bg-orange-700 text-white font-bold text-2xl py-4 px-12 rounded-xl shadow-xl transform hover:-translate-y-0.5 transition-all duration-150 mb-4 cursor-pointer">
+                <a href="SEU_LINK_DE_PAGAMENTO_AQUI">COMPRAR AGORA</a>
+            </div>
+            
+            <p class="text-xs text-gray-500 mt-4">Dúvidas? Entre em contacto via WhatsApp: 874877088</p>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-gray-950 text-gray-600 text-xs py-8 text-center border-t border-gray-900">
+        <p class="mb-2">&copy; 2026 NETO'S BUY MORE • BUY MORE TOTO'S. Todos os direitos reservados.</p>
+        <p class="opacity-50">Desenvolvido focado em alta conversão e carregamento rápido para YouTube Traffic.</p>
+    </footer>
+
+</body>
+</html>
